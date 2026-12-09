@@ -1,0 +1,1 @@
+/Users/skido/Study/LIMPACEMAKER_26/DATA/run2/ocean.010101-020012.sst_2x2_60N60S_anm.nc
