@@ -1,0 +1,1 @@
+/Users/skido/Study/LIMPACEMAKER_26/DATA/run6/indices_CM2_PM_6_box_rev.nc
